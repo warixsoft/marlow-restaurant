@@ -2,6 +2,12 @@
 
 Forty-cover dining room in Hackney. Guests book a table and send plates to the kitchen from their phone. Floor staff see the book. Kitchen bumps tickets.
 
+![Landing](docs/landing.png)
+
+The list:
+
+![Menu](docs/menu.png)
+
 Not a POS. Card payments are still the terminal by the door. Stripe is on the wishlist.
 
 ## Run
